@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logan Smith | Geoscience, GIS &amp; Climate Research Portfolio</title>
+  <meta name="description" content="Personal portfolio of Logan Smith — Cornell College Earth &amp; Environment / Geology major and Computer Science minor, Woods Hole Oceanographic Institution research student, and TRC Companies Geoscience Intern.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Logan Smith home">
+        <span class="brand__mark" aria-hidden="true">LS</span>
+        <span class="brand__text">
+          <span class="brand__name">Logan Smith</span>
+          <span class="brand__tag">Geoscience &bull; GIS &bull; Computer Science</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-divider" aria-hidden="true"></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="project.html">Project</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Opening Profile -->
+    <section class="hero">
+      <!-- Subtle Topographic Contour Graphic -->
+      <svg class="hero__topo" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="#146c78" stroke-width="1">
+          <path d="M-40 120 C 180 60, 320 210, 560 150 C 780 95, 960 20, 1240 110" opacity="0.22" />
+          <path d="M-40 165 C 190 100, 350 250, 590 190 C 810 135, 980 65, 1240 155" opacity="0.19" />
+          <path d="M-40 215 C 210 150, 380 295, 620 235 C 840 180, 1000 115, 1240 205" opacity="0.16" />
+          <path d="M-40 270 C 230 205, 410 345, 650 285 C 870 230, 1030 165, 1240 255" opacity="0.13" />
+          <path d="M-40 330 C 250 265, 440 400, 680 340 C 900 285, 1060 225, 1240 315" opacity="0.10" />
+          <ellipse cx="940" cy="360" rx="210" ry="95" opacity="0.16" />
+          <ellipse cx="940" cy="360" rx="150" ry="65" opacity="0.20" />
+          <ellipse cx="940" cy="360" rx="90" ry="38" opacity="0.24" />
+        </g>
+      </svg>
+
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__badges">
+            <span class="pill pill--accent">Posse Foundation Full-Tuition Scholar</span>
+            <span class="pill pill--ochre">AGU Accepted First Author</span>
+          </div>
+          <h1>Bridging Earth Science, Climate Modeling, and Field Geoscience.</h1>
+          <p class="hero__subtitle">
+            I am <strong>Logan Smith</strong>, an undergraduate Geology &amp; Earth and Environment major with a Computer Science minor at Cornell College (Expected May 2027). I combine paleoclimate modeling at Woods Hole Oceanographic Institution with hands-on environmental consulting fieldwork.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="project.html">Explore Flagship Research</a>
+            <a class="btn btn--secondary" href="resume.html">View Full Resume</a>
+            <a class="btn btn--secondary" href="#contact">Get in Touch</a>
+          </div>
+          <div class="hero__meta-row">
+            <span class="hero__meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Dallas, TX &bull; Mount Vernon, IA
+            </span>
+            <span class="hero__meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Cornell College &bull; Class of 2027 (3.6 GPA)
+            </span>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Recruiter Quick Snapshot">
+          <div class="profile-card__top">
+            <div class="avatar-monogram" aria-hidden="true">LS</div>
+            <div>
+              <h2 style="font-size: 1.4rem; margin-bottom: 0.1rem;">Logan Smith</h2>
+              <div class="profile-card__role">Geoscience &amp; Climate Data Analyst</div>
+            </div>
+          </div>
+          <ul class="snapshot-list">
+            <li>
+              <span class="snapshot-list__label">Education</span>
+              <span class="snapshot-list__value">B.A. Geology / Earth &amp; Environment, CS Minor (May 2027)</span>
+            </li>
+            <li>
+              <span class="snapshot-list__label">Research</span>
+              <span class="snapshot-list__value">Woods Hole Oceanographic Institution (WHOI) Guest Student</span>
+            </li>
+            <li>
+              <span class="snapshot-list__label">Industry</span>
+              <span class="snapshot-list__value">TRC Companies — Geoscience Intern (Soil &amp; Groundwater)</span>
+            </li>
+            <li>
+              <span class="snapshot-list__label">Toolkit</span>
+              <span class="snapshot-list__value">Python, ArcGIS Pro, Linux, CESM Climate Ensembles</span>
+            </li>
+            <li>
+              <span class="snapshot-list__label">Leadership</span>
+              <span class="snapshot-list__value">Environmental Club President &amp; Varsity Softball Athlete</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Key Highlights Strip -->
+    <section class="metrics-strip" aria-label="Career Highlights">
+      <div class="container metrics-grid">
+        <div class="metric">
+          <div class="metric__value">WHOI &amp; MIT</div>
+          <div class="metric__label">Guest Researcher &amp; Lab Speaker</div>
+        </div>
+        <div class="metric">
+          <div class="metric__value">AGU Abstract</div>
+          <div class="metric__label">First Author on Nepal Hydroclimate</div>
+        </div>
+        <div class="metric">
+          <div class="metric__value">TRC Companies</div>
+          <div class="metric__label">Environmental &amp; Geoscience Intern</div>
+        </div>
+        <div class="metric">
+          <div class="metric__value">3.6 / 4.0 GPA</div>
+          <div class="metric__label">Provost&rsquo;s List &amp; Posse Scholar</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Profile Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <p class="eyebrow">01 &mdash; Profile</p>
+            <h2>Scientifically rigorous, computationally fluent, and field-tested.</h2>
+            <p class="lead">
+              I thrive at the intersection of physical earth science and data-driven computation. Whether analyzing multi-century monsoon variability in climate model ensembles or collecting soil and groundwater samples on site, I bring structured problem-solving and clear technical communication.
+            </p>
+            <p style="color: var(--ink-secondary);">
+              At Cornell College, I pair coursework in Geographic Information Systems (GIS), Chemical Principles, and Statistics with Computer Science fundamentals. Outside the lab, I lead campus sustainability initiatives as President of the Environmental Club, compete as a four-year NCAA varsity softball student-athlete, and mentor peers as a member of the Cornell College LEADS Cohort.
+            </p>
+            <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <a class="btn btn--primary" href="resume.html">Read Full Resume &amp; CV</a>
+              <a class="btn btn--secondary" href="project.html">See Nepal Climate Case Study</a>
+            </div>
+          </div>
+
+          <div class="honors-panel">
+            <p class="eyebrow eyebrow--ochre">Honors &amp; Recognition</p>
+            <h3 style="margin-bottom: 0.25rem;">Selected Awards</h3>
+            <ul class="honors-list">
+              <li>
+                <span><strong>Posse Foundation Full-Tuition Leadership Scholarship</strong></span>
+                <span class="honors-list__year">2022&ndash;2027</span>
+              </li>
+              <li>
+                <span><strong>Mock Paleoclimatology NSF Proposal Winner</strong></span>
+                <span class="honors-list__year">Feb 2024</span>
+              </li>
+              <li>
+                <span><strong>Cornell College Provost&rsquo;s List High Honors</strong></span>
+                <span class="honors-list__year">2023&ndash;2024</span>
+              </li>
+              <li>
+                <span><strong>Cornell College LEADS Cohort</strong> (Leadership &amp; Professional Dev.)</span>
+                <span class="honors-list__year">2024&ndash;2025</span>
+              </li>
+              <li>
+                <span><strong>PLTW Engineering Design &amp; Development Award</strong></span>
+                <span class="honors-list__year">Apr 2023</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills / Competencies Section -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">02 &mdash; Competencies</p>
+            <h2>Core Skills &amp; Technical Capabilities</h2>
+          </div>
+          <p>Equipped for environmental consulting, GIS analysis, paleoclimate research, and technical operations.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3>Geoscience &amp; Field Methods</h3>
+            <p style="color: var(--ink-secondary); font-size: 0.95rem;">
+              Hands-on environmental site work paired with paleoclimate proxy interpretation and physical oceanography research.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Soil &amp; Groundwater Sampling</li>
+              <li class="tag">Field Observations</li>
+              <li class="tag">Paleoclimatology</li>
+              <li class="tag">Hydroclimate Proxies</li>
+              <li class="tag">Technical Documentation</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Computational &amp; GIS Systems</h3>
+            <p style="color: var(--ink-secondary); font-size: 0.95rem;">
+              Quantitative workflow automation, spatial mapping, and large climate ensemble analysis in Linux environments.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">ArcGIS Pro</li>
+              <li class="tag">Linux &amp; Git Bash</li>
+              <li class="tag">CESM Ensemble Data</li>
+              <li class="tag">Statistical Analysis</li>
+              <li class="tag">Microsoft Office Suite</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__icon card__icon--ochre" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Leadership &amp; Communication</h3>
+            <p style="color: var(--ink-secondary); font-size: 0.95rem;">
+              Proven ability to synthesize complex findings for scientific audiences, manage budgets, and deliver under pressure.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">AGU Scientific Writing</li>
+              <li class="tag">MIT Lab Presentations</li>
+              <li class="tag">Event &amp; Budget Mgmt</li>
+              <li class="tag">Client Hospitality</li>
+              <li class="tag">German (Introductory)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Highlights Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">03 &mdash; Experience</p>
+            <h2>Research, Fieldwork &amp; Professional Roles</h2>
+          </div>
+          <a class="btn btn--secondary" href="resume.html">Expand Full Resume &rarr;</a>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item timeline-item--featured">
+            <div class="timeline-item__header">
+              <div>
+                <h3>Geoscience Intern</h3>
+                <div class="timeline-item__org">TRC Companies &bull; Arlington, TX</div>
+              </div>
+              <span class="timeline-item__date">May 2026 &ndash; August 2026</span>
+            </div>
+            <ul>
+              <li>Supported environmental and geoscience projects through structured field observations, data analysis, and technical documentation.</li>
+              <li>Collected soil and groundwater samples following industry protocols for environmental assessment.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item timeline-item--featured">
+            <div class="timeline-item__header">
+              <div>
+                <h3>Research Guest Summer Student</h3>
+                <div class="timeline-item__org">Woods Hole Oceanographic Institution (WHOI) &bull; Woods Hole, MA</div>
+              </div>
+              <span class="timeline-item__date">May 2024 &ndash; Present</span>
+            </div>
+            <ul>
+              <li>Conducted independent physical oceanography and paleoclimate research under Dr. Caroline Ummenhofer, investigating Indian summer monsoon and central Nepal rainfall variability using the CESM Last Millennium Ensemble.</li>
+              <li>First author on an accepted <em>American Geophysical Union (AGU)</em> abstract and invited guest speaker at MIT&rsquo;s David McGee lab group.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-item__header">
+              <div>
+                <h3>President &amp; Former Social Media Director</h3>
+                <div class="timeline-item__org">Cornell College Environmental Club &bull; Mount Vernon, IA</div>
+              </div>
+              <span class="timeline-item__date">2023 &ndash; Spring 2027</span>
+            </div>
+            <ul>
+              <li>Direct campus sustainability programming, managing event logistics, club budgets, and administrative approvals.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-item__header">
+              <div>
+                <h3>Customer Service &amp; Hospitality Roles</h3>
+                <div class="timeline-item__org">Bluebird Caf&eacute; &bull; Soft as a Grape &bull; Dallas Country Club &bull; Trader Joe&rsquo;s</div>
+              </div>
+              <span class="timeline-item__date">2022 &ndash; Present</span>
+            </div>
+            <ul>
+              <li>Built high-trust relationships in fast-paced service environments across Iowa, Massachusetts, and Texas while balancing full-time coursework and varsity athletics.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Teaser -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="spotlight-card">
+          <div>
+            <p class="eyebrow">Featured Project Spotlight</p>
+            <h2>Last Millennium Hydroclimate Variability in Central Nepal</h2>
+            <p>
+              How do 1,000-year climate model simulations compare against physical cave stalagmite records? Explore my Woods Hole Oceanographic Institution research integrating CESM Last Millennium Ensemble data with speleothem rainfall reconstructions—presented at MIT and accepted by the American Geophysical Union.
+            </p>
+            <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.85rem;">
+              <a class="btn btn--primary" href="project.html">Read Full Project Case Study &rarr;</a>
+              <a class="btn btn--ghost-light" href="resume.html#publications">View Publication Citation</a>
+            </div>
+          </div>
+
+          <div class="spotlight-stats">
+            <div>
+              <div class="spotlight-stat__label">Institution &amp; Advisor</div>
+              <div class="spotlight-stat__val">Woods Hole Oceanographic Institution (Dr. C. Ummenhofer)</div>
+            </div>
+            <div>
+              <div class="spotlight-stat__label">Methods &amp; Data</div>
+              <div class="spotlight-stat__val">CESM Last Millennium Ensemble &amp; Stalagmite &delta;<sup>18</sup>O Reconstructions</div>
+            </div>
+            <div>
+              <div class="spotlight-stat__label">Dissemination</div>
+              <div class="spotlight-stat__val">AGU Accepted Abstract (First Author) &bull; MIT Lab Talk</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">04 &mdash; Contact</p>
+            <h2>Connect with Logan Smith</h2>
+          </div>
+          <p>Open to geoscience internships, GIS &amp; environmental consulting roles, and climate research collaborations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <a class="contact-item" href="mailto:LSmith27@cornellcollege.edu">
+              <div class="card__icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Academic Email</div>
+                <div class="contact-item__value">LSmith27@cornellcollege.edu</div>
+              </div>
+            </a>
+
+            <a class="contact-item" href="mailto:Logunline@gmail.com">
+              <div class="card__icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Personal Email</div>
+                <div class="contact-item__value">Logunline@gmail.com</div>
+              </div>
+            </a>
+
+            <a class="contact-item" href="tel:+12147949041">
+              <div class="card__icon card__icon--ochre" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Phone</div>
+                <div class="contact-item__value">(214) 794-9041</div>
+              </div>
+            </a>
+
+            <a class="contact-item" href="https://www.linkedin.com/in/logan-smith2024" target="_blank" rel="noopener noreferrer">
+              <div class="card__icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">LinkedIn</div>
+                <div class="contact-item__value">linkedin.com/in/logan-smith2024</div>
+              </div>
+            </a>
+          </div>
+
+          <form class="contact-form" id="recruiter-form">
+            <h3 style="margin-bottom: 0.35rem;">Quick Recruiter Inquiry</h3>
+            <p style="font-size: 0.92rem; color: var(--ink-secondary); margin: 0 0 1.15rem;">
+              Compose a message and open it directly in your email client addressed to Logan.
+            </p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="sender-name">Your Name &amp; Organization</label>
+                <input id="sender-name" name="name" type="text" placeholder="e.g., Alex Rivera, Environmental Recruiting" required>
+              </div>
+              <div class="form-field">
+                <label for="inquiry-topic">Inquiry Topic</label>
+                <select id="inquiry-topic" name="topic">
+                  <option value="Geoscience / Environmental Opportunity">Geoscience / Environmental Opportunity</option>
+                  <option value="GIS &amp; Data Analysis Role">GIS &amp; Data Analysis Role</option>
+                  <option value="Research Collaboration">Research Collaboration</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="sender-message">Message</label>
+                <textarea id="sender-message" name="message" rows="4" placeholder="Share role details, timeline, or questions..." required></textarea>
+              </div>
+              <div>
+                <button class="btn btn--primary" type="submit" style="width: 100%;">Open Email Draft to Logan</button>
+                <p class="form-note">Opens your default mail app addressed to <code>LSmith27@cornellcollege.edu</code>.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Smith</strong> &bull; Geology / Earth &amp; Environment &amp; Computer Science &bull; Dallas, TX &amp; Mount Vernon, IA
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="project.html">Project</a>
+        <a href="https://www.linkedin.com/in/logan-smith2024" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.getElementById("primary-nav");
+      if (toggle && nav) {
+        toggle.addEventListener("click", function () {
+          const isOpen = nav.classList.toggle("is-open");
+          toggle.setAttribute("aria-expanded", String(isOpen));
+        });
+        nav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            nav.classList.remove("is-open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      const form = document.getElementById("recruiter-form");
+      if (form) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const name = document.getElementById("sender-name").value.trim();
+          const topic = document.getElementById("inquiry-topic").value;
+          const message = document.getElementById("sender-message").value.trim();
+          const subject = encodeURIComponent("[" + topic + "] Inquiry from " + name);
+          const body = encodeURIComponent("Hello Logan,\n\n" + message + "\n\nBest regards,\n" + name);
+          window.location.href = "mailto:LSmith27@cornellcollege.edu?subject=" + subject + "&body=" + body;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
